@@ -71,12 +71,12 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "value": "https://docs.google.com/spreadsheets/d/12oWfTsX1jhB1DlU3UR9v8FIXGC7ht-xySUeLXFQWiig/edit?gid=569756928#gid=569756928",
+          "value": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit",
           "mode": "url"
         },
         "sheetName": {
           "__rl": true,
-          "value": "https://docs.google.com/spreadsheets/d/12oWfTsX1jhB1DlU3UR9v8FIXGC7ht-xySUeLXFQWiig/edit?gid=569756928#gid=569756928",
+          "value": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit",
           "mode": "url"
         },
         "filtersUI": {
@@ -108,7 +108,7 @@
         "operation": "appendOrUpdate",
         "documentId": {
           "__rl": true,
-          "value": "https://docs.google.com/spreadsheets/d/12oWfTsX1jhB1DlU3UR9v8FIXGC7ht-xySUeLXFQWiig/edit?gid=569756928#gid=569756928",
+          "value": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit",
           "mode": "url"
         },
         "sheetName": {
@@ -116,7 +116,7 @@
           "value": 569756928,
           "mode": "list",
           "cachedResultName": "Tasks",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/12oWfTsX1jhB1DlU3UR9v8FIXGC7ht-xySUeLXFQWiig/edit#gid=569756928"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit"
         },
         "columns": {
           "mappingMode": "defineBelow",
